@@ -6,12 +6,16 @@ import Auth_Store from "../states/Auth_Store.js";
 import User_Store from "../states/User_Store.js";
 import Global_Chat from "../components/Global_Chat";
 
+import GridBg from "../components/frontend/GridBg.jsx";
+
+
 function Home_Content() {
     const { firebase_uid, is_authenticated } = Auth_Store();
     const { username, set_username } = User_Store();
 
     return (
         <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
+            <GridBg/>
             <h1 className="text-4xl font-bold text-blue-600">3Doodle</h1>
             <h2 className="text-2xl font-semibold text-gray-700">
                 Welcome, {username}!
